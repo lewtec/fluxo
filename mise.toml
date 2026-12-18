@@ -1,6 +1,6 @@
 [tools]
 go = "1.27.5"
-node = "24"
+node = "26"
 goreleaser = "2.20.6"
 svu = "3.4.4"
 
