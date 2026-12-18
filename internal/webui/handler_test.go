@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/cenkalti/rain/torrent"
+	"github.com/cenkalti/rain/v2/torrent"
 )
 
 func TestParseAddRequestRequiresSource(t *testing.T) {

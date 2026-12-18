@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/cenkalti/rain/torrent"
+	"github.com/cenkalti/rain/v2/torrent"
 )
 
 // Manager wraps Rain's session and provides event bus
@@ -101,7 +101,7 @@ func (m *Manager) RemoveTorrent(id string) error {
 		return err
 	}
 
-	if err := m.session.RemoveTorrent(id); err != nil {
+	if err := m.session.RemoveTorrent(id, false); err != nil {
 		return fmt.Errorf("removing torrent: %w", err)
 	}
 
